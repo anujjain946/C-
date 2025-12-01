@@ -1,0 +1,15 @@
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.AssemblyInfoInputs.cache
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.AssemblyInfo.cs
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.sourcelink.json
+/var/www/html/dotnet/oop/Encapsulation/bin/Debug/net8.0/Encapsulation
+/var/www/html/dotnet/oop/Encapsulation/bin/Debug/net8.0/Encapsulation.deps.json
+/var/www/html/dotnet/oop/Encapsulation/bin/Debug/net8.0/Encapsulation.runtimeconfig.json
+/var/www/html/dotnet/oop/Encapsulation/bin/Debug/net8.0/Encapsulation.dll
+/var/www/html/dotnet/oop/Encapsulation/bin/Debug/net8.0/Encapsulation.pdb
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.dll
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/refint/Encapsulation.dll
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.pdb
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/Encapsulation.genruntimeconfig.cache
+/var/www/html/dotnet/oop/Encapsulation/obj/Debug/net8.0/ref/Encapsulation.dll
