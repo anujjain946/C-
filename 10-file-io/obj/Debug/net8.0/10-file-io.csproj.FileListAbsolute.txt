@@ -1,0 +1,14 @@
+/var/www/html/dotnet/10-file-io/bin/Debug/net8.0/10-file-io
+/var/www/html/dotnet/10-file-io/bin/Debug/net8.0/10-file-io.deps.json
+/var/www/html/dotnet/10-file-io/bin/Debug/net8.0/10-file-io.runtimeconfig.json
+/var/www/html/dotnet/10-file-io/bin/Debug/net8.0/10-file-io.dll
+/var/www/html/dotnet/10-file-io/bin/Debug/net8.0/10-file-io.pdb
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.AssemblyInfoInputs.cache
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.AssemblyInfo.cs
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.dll
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/refint/10-file-io.dll
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.pdb
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/10-file-io.genruntimeconfig.cache
+/var/www/html/dotnet/10-file-io/obj/Debug/net8.0/ref/10-file-io.dll

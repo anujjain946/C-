@@ -1,0 +1,14 @@
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.AssemblyInfoInputs.cache
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.AssemblyInfo.cs
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/w3school/helloWorld/bin/Debug/net8.0/helloWorld
+/var/www/html/dotnet/w3school/helloWorld/bin/Debug/net8.0/helloWorld.deps.json
+/var/www/html/dotnet/w3school/helloWorld/bin/Debug/net8.0/helloWorld.runtimeconfig.json
+/var/www/html/dotnet/w3school/helloWorld/bin/Debug/net8.0/helloWorld.dll
+/var/www/html/dotnet/w3school/helloWorld/bin/Debug/net8.0/helloWorld.pdb
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.dll
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/refint/helloWorld.dll
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.pdb
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/helloWorld.genruntimeconfig.cache
+/var/www/html/dotnet/w3school/helloWorld/obj/Debug/net8.0/ref/helloWorld.dll

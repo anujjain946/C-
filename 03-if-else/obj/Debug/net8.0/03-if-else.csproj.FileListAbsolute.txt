@@ -1,0 +1,14 @@
+/var/www/html/dotnet/03-if-else/bin/Debug/net8.0/03-if-else
+/var/www/html/dotnet/03-if-else/bin/Debug/net8.0/03-if-else.deps.json
+/var/www/html/dotnet/03-if-else/bin/Debug/net8.0/03-if-else.runtimeconfig.json
+/var/www/html/dotnet/03-if-else/bin/Debug/net8.0/03-if-else.dll
+/var/www/html/dotnet/03-if-else/bin/Debug/net8.0/03-if-else.pdb
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.AssemblyInfoInputs.cache
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.AssemblyInfo.cs
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.dll
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/refint/03-if-else.dll
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.pdb
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/03-if-else.genruntimeconfig.cache
+/var/www/html/dotnet/03-if-else/obj/Debug/net8.0/ref/03-if-else.dll

@@ -1,0 +1,14 @@
+/var/www/html/dotnet/03-if-else/04-switch/bin/Debug/net8.0/04-switch
+/var/www/html/dotnet/03-if-else/04-switch/bin/Debug/net8.0/04-switch.deps.json
+/var/www/html/dotnet/03-if-else/04-switch/bin/Debug/net8.0/04-switch.runtimeconfig.json
+/var/www/html/dotnet/03-if-else/04-switch/bin/Debug/net8.0/04-switch.dll
+/var/www/html/dotnet/03-if-else/04-switch/bin/Debug/net8.0/04-switch.pdb
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.AssemblyInfoInputs.cache
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.AssemblyInfo.cs
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.dll
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/refint/04-switch.dll
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.pdb
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/04-switch.genruntimeconfig.cache
+/var/www/html/dotnet/03-if-else/04-switch/obj/Debug/net8.0/ref/04-switch.dll

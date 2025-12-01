@@ -1,0 +1,14 @@
+/var/www/html/dotnet/02-user-input/bin/Debug/net8.0/02-user-input
+/var/www/html/dotnet/02-user-input/bin/Debug/net8.0/02-user-input.deps.json
+/var/www/html/dotnet/02-user-input/bin/Debug/net8.0/02-user-input.runtimeconfig.json
+/var/www/html/dotnet/02-user-input/bin/Debug/net8.0/02-user-input.dll
+/var/www/html/dotnet/02-user-input/bin/Debug/net8.0/02-user-input.pdb
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.AssemblyInfoInputs.cache
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.AssemblyInfo.cs
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.dll
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/refint/02-user-input.dll
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.pdb
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/02-user-input.genruntimeconfig.cache
+/var/www/html/dotnet/02-user-input/obj/Debug/net8.0/ref/02-user-input.dll

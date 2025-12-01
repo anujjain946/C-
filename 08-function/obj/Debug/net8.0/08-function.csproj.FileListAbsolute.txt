@@ -1,0 +1,14 @@
+/var/www/html/dotnet/08-function/bin/Debug/net8.0/08-function
+/var/www/html/dotnet/08-function/bin/Debug/net8.0/08-function.deps.json
+/var/www/html/dotnet/08-function/bin/Debug/net8.0/08-function.runtimeconfig.json
+/var/www/html/dotnet/08-function/bin/Debug/net8.0/08-function.dll
+/var/www/html/dotnet/08-function/bin/Debug/net8.0/08-function.pdb
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.AssemblyInfoInputs.cache
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.AssemblyInfo.cs
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.dll
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/refint/08-function.dll
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.pdb
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/08-function.genruntimeconfig.cache
+/var/www/html/dotnet/08-function/obj/Debug/net8.0/ref/08-function.dll

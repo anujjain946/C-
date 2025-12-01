@@ -1,0 +1,14 @@
+/var/www/html/dotnet/07-array/bin/Debug/net8.0/07-array
+/var/www/html/dotnet/07-array/bin/Debug/net8.0/07-array.deps.json
+/var/www/html/dotnet/07-array/bin/Debug/net8.0/07-array.runtimeconfig.json
+/var/www/html/dotnet/07-array/bin/Debug/net8.0/07-array.dll
+/var/www/html/dotnet/07-array/bin/Debug/net8.0/07-array.pdb
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.AssemblyInfoInputs.cache
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.AssemblyInfo.cs
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.dll
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/refint/07-array.dll
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.pdb
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/07-array.genruntimeconfig.cache
+/var/www/html/dotnet/07-array/obj/Debug/net8.0/ref/07-array.dll

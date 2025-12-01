@@ -1,0 +1,14 @@
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/bin/Debug/net8.0/05-for-loop
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/bin/Debug/net8.0/05-for-loop.deps.json
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/bin/Debug/net8.0/05-for-loop.runtimeconfig.json
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/bin/Debug/net8.0/05-for-loop.dll
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/bin/Debug/net8.0/05-for-loop.pdb
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.AssemblyInfoInputs.cache
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.AssemblyInfo.cs
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.dll
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/refint/05-for-loop.dll
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.pdb
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/05-for-loop.genruntimeconfig.cache
+/var/www/html/dotnet/03-if-else/04-switch/05-for-loop/obj/Debug/net8.0/ref/05-for-loop.dll

@@ -1,0 +1,14 @@
+/var/www/html/dotnet/09-calculator/bin/Debug/net8.0/09-calculator
+/var/www/html/dotnet/09-calculator/bin/Debug/net8.0/09-calculator.deps.json
+/var/www/html/dotnet/09-calculator/bin/Debug/net8.0/09-calculator.runtimeconfig.json
+/var/www/html/dotnet/09-calculator/bin/Debug/net8.0/09-calculator.dll
+/var/www/html/dotnet/09-calculator/bin/Debug/net8.0/09-calculator.pdb
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.AssemblyInfoInputs.cache
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.AssemblyInfo.cs
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.dll
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/refint/09-calculator.dll
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.pdb
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/09-calculator.genruntimeconfig.cache
+/var/www/html/dotnet/09-calculator/obj/Debug/net8.0/ref/09-calculator.dll

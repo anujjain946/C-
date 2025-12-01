@@ -1,0 +1,14 @@
+/var/www/html/dotnet/01-hello/bin/Debug/net8.0/01-hello
+/var/www/html/dotnet/01-hello/bin/Debug/net8.0/01-hello.deps.json
+/var/www/html/dotnet/01-hello/bin/Debug/net8.0/01-hello.runtimeconfig.json
+/var/www/html/dotnet/01-hello/bin/Debug/net8.0/01-hello.dll
+/var/www/html/dotnet/01-hello/bin/Debug/net8.0/01-hello.pdb
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.GeneratedMSBuildEditorConfig.editorconfig
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.AssemblyInfoInputs.cache
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.AssemblyInfo.cs
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.csproj.CoreCompileInputs.cache
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.dll
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/refint/01-hello.dll
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.pdb
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/01-hello.genruntimeconfig.cache
+/var/www/html/dotnet/01-hello/obj/Debug/net8.0/ref/01-hello.dll
